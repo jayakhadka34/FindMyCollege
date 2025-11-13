@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Amrit Science Campus (ASCOL)", "faculty": "Science", "location": "Kathmandu", "programs": ["BSc CSIT", "BSc Physics"] },
+  { "id": 2, "name": "Pulchowk Campus", "faculty": "Engineering", "location": "Lalitpur", "programs": ["BE Computer", "BE Civil"] },
+  { "id": 3, "name": "KIST Medical College", "faculty": "Medicine", "location": "Lalitpur", "programs": ["MBBS", "BDS"] },
+  { "id": 4, "name": "St. Xavier's College", "faculty": "Science", "location": "Kathmandu", "programs": ["BSc Microbiology", "BSc Physics"] }
+]
